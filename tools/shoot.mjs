@@ -13,11 +13,13 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseArgs } from "node:util";
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const args = Object.fromEntries(
-  process.argv.slice(2).reduce((acc, a, i, all) => (a.startsWith("--") ? [...acc, [a.slice(2), all[i + 1]]] : acc), []),
-);
+const { values: args } = parseArgs({ options: {
+  root: { type: "string" }, out: { type: "string" },
+  themes: { type: "string" }, scenes: { type: "string" },
+} });
 const root = path.resolve(args.root ?? repo);
 const out = path.resolve(args.out ?? path.join(repo, "shots", "current"));
 const code = process.env.VSCODE_BIN ?? "/Applications/vscode.app/Contents/MacOS/Code";
@@ -29,12 +31,14 @@ const font = process.platform === "darwin" ? "Menlo" : "DejaVu Sans Mono";
 const W = 1440,
   H = 900;
 
-const THEMES = {
-  nya: "nya",
-  danica: "danica",
-  laurent: "laurent",
-  "cute-theme": "cute theme",
-};
+const themesDir = path.join(root, "themes");
+const themes = new Map();
+for (const entry of fs.readdirSync(themesDir, { withFileTypes: true })) {
+  const manifest = path.join(themesDir, entry.name, "package.json");
+  if (entry.isDirectory() && fs.existsSync(manifest)) {
+    themes.set(entry.name, JSON.parse(fs.readFileSync(manifest)));
+  }
+}
 
 const settings = (label, tmp) => ({
   "workbench.colorTheme": label,
@@ -325,21 +329,22 @@ const SCENES = {
 };
 for (const f of LANGS) SCENES["lang-" + path.basename(f).replace(/\W/g, "_")] = (page) => open(page, f, 3500);
 
-const pickedThemes = args.themes ? args.themes.split(",") : Object.keys(THEMES);
+const pickedThemes = args.themes ? args.themes.split(",") : [...themes.keys()];
 const pickedScenes = args.scenes ? args.scenes.split(",") : Object.keys(SCENES);
 
-for (const theme of pickedThemes) if (!Object.hasOwn(THEMES, theme)) throw Error("Unknown theme " + theme);
+for (const theme of pickedThemes) if (!themes.has(theme)) throw Error("Unknown theme " + theme);
 for (const scene of pickedScenes) if (!Object.hasOwn(SCENES, scene)) throw Error("Unknown scene " + scene);
 
 for (const theme of pickedThemes) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `shoot-${theme}-`));
   let app;
   try {
+    const manifest = themes.get(theme);
     const ws = makeWorkspace(tmp);
     const user = path.join(tmp, "user", "User");
     fs.mkdirSync(user, { recursive: true });
     fs.writeFileSync(path.join(user, "keybindings.json"), JSON.stringify(keybindings, null, 2));
-    fs.writeFileSync(path.join(user, "settings.json"), JSON.stringify(settings(THEMES[theme], tmp), null, 2));
+    fs.writeFileSync(path.join(user, "settings.json"), JSON.stringify(settings(manifest.contributes.themes[0].label, tmp), null, 2));
     fs.mkdirSync(path.join(tmp, "ext"));
     app = await electron.launch({
       executablePath: code,
@@ -372,7 +377,6 @@ for (const theme of pickedThemes) {
     );
     await sleep(4000);
     const ext = path.join(root, "themes", theme);
-    const manifest = JSON.parse(fs.readFileSync(path.join(ext, "package.json")));
     const themeFile = parse(fs.readFileSync(path.join(ext, manifest.contributes.themes[0].path), "utf8"));
     await page.waitForFunction(bg => getComputedStyle(document.querySelector(".monaco-workbench"))
       .getPropertyValue("--vscode-editor-background").trim().toLowerCase() === bg, themeFile.colors["editor.background"].toLowerCase());
