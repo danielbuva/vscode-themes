@@ -36,11 +36,11 @@ To introduce a workbench color added after the pinned editor version, update the
 
 ## Refresh the gallery
 
-For one theme, run the following commands on the reference capture machine. Asset import uses the `cwebp` command from libwebp to losslessly encode the editor PNGs. The capture metadata ties those images to the fixture and theme files. Review the new images before committing them.
+For one theme, run the following commands on the reference capture machine. Asset import uses the `cwebp` command from libwebp to losslessly encode the editor PNGs. Choose a fresh output directory for each change and supply that same path to the import command. The capture metadata ties the images to the fixture and theme files. Review the new images before committing them.
 
 ```sh
-npm run shots -- --themes nya
-npm run preview:assets -- --theme nya
+npm run shots -- --themes nya --out shots/nya-selection-review
+npm run preview:assets -- --from shots/nya-selection-review --theme nya
 npm run preview:build
 python3 -m http.server 8000 --directory dist/preview
 ```
