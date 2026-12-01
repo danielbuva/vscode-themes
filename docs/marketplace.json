@@ -1,0 +1,109 @@
+{
+  "measuredAt": "2026-12-01T22:04:46.095Z",
+  "extensions": [
+    {
+      "id": "dani.cute-theme-hi",
+      "listing": "https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi",
+      "installs": 2211,
+      "averageRating": null,
+      "ratingCount": 0,
+      "latestVersion": "0.0.1",
+      "engine": "^1.69.0",
+      "firstPublished": "2022-08-02T05:52:55.71Z",
+      "releases": [
+        {
+          "version": "0.0.1",
+          "lastUpdated": "2022-08-02T05:55:16.12Z"
+        }
+      ],
+      "reviewCount": 0,
+      "reviewsUrl": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/cute-theme-hi/reviews?api-version=7.2-preview.1"
+    },
+    {
+      "id": "dani.danica",
+      "listing": "https://marketplace.visualstudio.com/items?itemName=dani.danica",
+      "installs": 118,
+      "averageRating": null,
+      "ratingCount": 0,
+      "latestVersion": "0.0.3",
+      "engine": "^1.76.0",
+      "firstPublished": "2023-03-12T07:56:26.543Z",
+      "releases": [
+        {
+          "version": "0.0.3",
+          "lastUpdated": "2023-03-13T00:55:28.89Z"
+        },
+        {
+          "version": "0.0.2",
+          "lastUpdated": "2023-03-13T00:07:24.083Z"
+        },
+        {
+          "version": "0.0.1",
+          "lastUpdated": "2023-03-12T08:02:51.07Z"
+        }
+      ],
+      "reviewCount": 0,
+      "reviewsUrl": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/danica/reviews?api-version=7.2-preview.1"
+    },
+    {
+      "id": "dani.laurent",
+      "listing": "https://marketplace.visualstudio.com/items?itemName=dani.laurent",
+      "installs": 57,
+      "averageRating": null,
+      "ratingCount": 0,
+      "latestVersion": "0.0.2",
+      "engine": "^1.76.0",
+      "firstPublished": "2023-03-23T00:10:36.283Z",
+      "releases": [
+        {
+          "version": "0.0.2",
+          "lastUpdated": "2023-03-23T00:22:14.533Z"
+        },
+        {
+          "version": "0.0.1",
+          "lastUpdated": "2023-03-23T00:14:01.357Z"
+        }
+      ],
+      "reviewCount": 0,
+      "reviewsUrl": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/laurent/reviews?api-version=7.2-preview.1"
+    },
+    {
+      "id": "dani.nya",
+      "listing": "https://marketplace.visualstudio.com/items?itemName=dani.nya",
+      "installs": 352,
+      "averageRating": null,
+      "ratingCount": 0,
+      "latestVersion": "0.4.0",
+      "engine": "^1.76.0",
+      "firstPublished": "2023-03-10T07:55:12.43Z",
+      "releases": [
+        {
+          "version": "0.4.0",
+          "lastUpdated": "2023-03-10T22:11:09.953Z"
+        },
+        {
+          "version": "0.3.1",
+          "lastUpdated": "2023-03-12T08:12:53.063Z"
+        },
+        {
+          "version": "0.3.0",
+          "lastUpdated": "2023-03-10T21:06:13.86Z"
+        },
+        {
+          "version": "0.2.0",
+          "lastUpdated": "2023-03-10T18:26:12.157Z"
+        },
+        {
+          "version": "0.1.0",
+          "lastUpdated": "2023-03-10T16:58:30.633Z"
+        },
+        {
+          "version": "0.0.1",
+          "lastUpdated": "2023-03-10T07:59:14.123Z"
+        }
+      ],
+      "reviewCount": 0,
+      "reviewsUrl": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/nya/reviews?api-version=7.2-preview.1"
+    }
+  ]
+}
