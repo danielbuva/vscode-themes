@@ -11,7 +11,9 @@ export VSCODE_BIN="/Applications/vscode.app/Contents/MacOS/Code"
 npm run visual
 ```
 
-On Linux, point the variable at the unpacked `VSCode-linux-x64/code` binary and use a display or `xvfb-run -a -s "-screen 0 1600x1000x24" npm run visual`. Install Git and DejaVu Sans Mono. The [verification workflow](../.github/workflows/verify.yml) pins the Linux archive and checks its SHA-256. The desktop test harness uses POSIX tools. The extension packages themselves are platform-independent.
+On Linux, point the variable at the unpacked `VSCode-linux-x64/code` binary and use a display or `xvfb-run -a -s "-screen 0 1600x1000x24" npm run visual`. Install Git and DejaVu Sans Mono. The [verification workflow](../.github/workflows/verify.yml) pins the Linux archive and checks its SHA-256. GitHub's Ubuntu runners need the unpacked editor’s sandbox helper to have the same owner and mode as a system installation. The workflow applies those settings to Microsoft's verified archive. If Electron exits before opening a window, set `DEBUG=pw:browser` to see its startup log. [VS Code's Linux sandbox instructions](https://code.visualstudio.com/docs/setup/portable#_linux)
+
+The desktop test harness uses POSIX tools. The extension packages themselves are platform-independent.
 
 ## Reading the result
 
