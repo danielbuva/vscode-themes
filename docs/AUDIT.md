@@ -9,7 +9,7 @@ The shared repository began with four independently published extensions. The im
 | dani.laurent | 0.0.1 | 0.0.2 | ^1.76.0 | vs-dark |
 | dani.cute-theme-hi | 0.0.1 | 0.0.1 | ^1.69.0 | hc-light |
 
-The original manifests each contribute a single color theme. Each has its own icon artwork, README, changelog and screenshot. Cute theme's heart was present on disk without an icon entry in its manifest. Three directories contain an explicit MIT license. The provenance record covers the historical dependencies, notices and remaining rights questions. [Imported repository](https://github.com/danielbuva/vscode-themes/tree/862f21c) · [Mirrored releases](https://github.com/danielbuva/vscode-themes/releases) · [Marketplace measurements](IMPACT.md) · [Provenance](PROVENANCE.md)
+The original manifests each contribute a single color theme. Each has its own icon artwork, README, changelog and screenshot. Cute theme's heart was present on disk without an icon entry in its manifest. At import, three directories contained an explicit MIT license. On December 1, Dani added MIT notices for their own contributions to cute theme and the shared tooling and documentation. The provenance record covers the historical dependencies, notices and remaining rights questions. [Imported repository](https://github.com/danielbuva/vscode-themes/tree/862f21c) · [Mirrored releases](https://github.com/danielbuva/vscode-themes/releases) · [Marketplace measurements](IMPACT.md) · [Provenance](PROVENANCE.md)
 
 ## Work already in the checkout
 
@@ -30,3 +30,16 @@ The review retained the published extension IDs, theme-picker labels, inherited 
 On December 1, all four candidate VSIXs installed in empty macOS arm64 profiles and rendered the TypeScript fixture in the minimum stable version declared by their manifest. The probe checks the real workbench's editor foreground, background and status bar colors and verifies that several syntax colors reached the rendered code. These results cover the fixture and sampled surfaces. Later VS Code releases added more workbench color IDs than the older editors can display.
 
 To repeat with a matching desktop download, set `VSCODE_CLI` to its `bin/code` launcher and `VSCODE_BIN` to its Electron executable. Run `node tools/floor-smoke.mjs 1.69.0 --package` for cute theme or substitute `1.76.0` for the other three. On Ubuntu x64 the CI wrapper downloads and checksum-verifies the editor, then runs the probe under Xvfb. [Minimum-version probe](../tools/floor-smoke.mjs) · [Linux runner](../tools/test-floor-ci.sh)
+
+## Upgrade check from the public packages
+
+On December 1, 2026, VS Code 1.148.0 on macOS arm64 upgraded all four public VSIXs to the local candidates through its ordinary CLI install command, without `--force`. The test downloaded the highest stable release for each ID and checked its SHA-256 against the Gallery. Four disposable profiles each started with all four public releases installed and a different theme selected in `workbench.colorTheme`.
+
+| Extension | Installed public version | Installed candidate |
+| --- | --- | --- |
+| dani.nya | 0.4.0 | 0.4.1 |
+| dani.danica | 0.0.3 | 0.0.4 |
+| dani.laurent | 0.0.2 | 0.0.3 |
+| dani.cute-theme-hi | 0.0.1 | 0.0.2 |
+
+In every profile, `--list-extensions --show-versions` reported exactly the four original IDs at the four candidate versions after the upgrade. The saved settings were byte-identical, and the selected theme's label, workbench base and referenced theme file resolved in the newly installed package. [Published versions and package history](IMPACT.md)
