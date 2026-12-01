@@ -1,0 +1,45 @@
+{
+  "css": {
+    "editor.background": "#190231",
+    "editor.foreground": "#bea6f7",
+    "sideBar.background": "#190231",
+    "statusBar.background": "#330066",
+    "editorError.foreground": "#ff910a",
+    "diffEditor.insertedTextBackground": "rgba(139, 239, 62, 0.12)",
+    "terminal.ansiRed": "#ff6b81",
+    "tab.activeBackground": "#250b41"
+  },
+  "parameter": "rgb(202, 153, 255)",
+  "syntax": [
+    {
+      "text": "enum",
+      "color": "rgb(95, 43, 151)",
+      "weight": "700",
+      "style": "normal"
+    },
+    {
+      "text": " ",
+      "color": "rgb(190, 166, 247)",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "text": "Mood",
+      "color": "rgb(210, 159, 252)",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "text": " ",
+      "color": "rgb(190, 166, 247)",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "text": "{",
+      "color": "rgb(166, 77, 255)",
+      "weight": "400",
+      "style": "normal"
+    }
+  ]
+}

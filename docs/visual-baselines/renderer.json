@@ -1,0 +1,12 @@
+{
+  "version": "1.148.0",
+  "commit": "661626d0e72f97806550790a98fb87116c9db825",
+  "os": "darwin",
+  "arch": "arm64",
+  "osRelease": "25.6.0",
+  "font": "Menlo",
+  "fontSHA256": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6",
+  "width": 1440,
+  "height": 900,
+  "pixelRatio": 1
+}
