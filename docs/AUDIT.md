@@ -9,7 +9,7 @@ The shared repository began with four independently published extensions. The im
 | dani.laurent | 0.0.1 | 0.0.2 | ^1.76.0 | vs-dark |
 | dani.cute-theme-hi | 0.0.1 | 0.0.1 | ^1.69.0 | hc-light |
 
-The original manifests each contribute a single color theme. Each has its own icon artwork, README, changelog and screenshot. Cute theme's heart was present on disk without an icon entry in its manifest. At import, three directories contained an explicit MIT license. On December 1, Dani added MIT notices for their own contributions to cute theme and the shared tooling and documentation. The provenance record covers the historical dependencies, notices and remaining rights questions. [Imported repository](https://github.com/danielbuva/vscode-themes/tree/862f21c) · [Mirrored releases](https://github.com/danielbuva/vscode-themes/releases) · [Marketplace measurements](IMPACT.md) · [Provenance](PROVENANCE.md)
+The original manifests each contribute a single color theme. Each has its own icon artwork, README, changelog and screenshot. Cute theme's heart was present on disk without an icon entry in its manifest. At import, three directories contained an explicit MIT license. On December 1, Dani added MIT notices for their own contributions to cute theme and the shared tooling and documentation. The provenance record covers the historical dependencies, notices and Dani’s authorship of all four icons. [Imported repository](https://github.com/danielbuva/vscode-themes/tree/862f21c) · [Mirrored releases](https://github.com/danielbuva/vscode-themes/releases) · [Marketplace measurements](IMPACT.md) · [Provenance](PROVENANCE.md)
 
 ## Work already in the checkout
 

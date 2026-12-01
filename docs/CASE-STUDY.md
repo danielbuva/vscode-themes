@@ -42,7 +42,7 @@ On **December 1, 2026**, the public Marketplace listings reported **2,738 cumula
 
 ## Credits
 
-Dani created and published the original extensions. Danica co-designed the theme that carries her name, and Dani made laurent for Laurent. The token rules also have roots in Night Owl and Bearded Theme. A Claude-assisted design pass produced the refinements and before/after evidence shown above. The later Codex-assisted work added the shared verification, packaging, gallery and documentation around those designs. [Design-pass record](REFINEMENT.md) · [Provenance and licenses](PROVENANCE.md)
+Dani created the original extensions and their four icons, and published the themes on the Marketplace. Danica co-designed the theme that carries her name, and Dani made laurent for Laurent. The token rules also have roots in Night Owl and Bearded Theme. A Claude-assisted design pass produced the refinements and before/after evidence shown above. The later Codex-assisted work added the shared verification, packaging, gallery and documentation around those designs. [Design-pass record](REFINEMENT.md) · [Provenance and licenses](PROVENANCE.md)
 
 ## Portfolio copy
 
