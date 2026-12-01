@@ -42,4 +42,4 @@ For one theme, add `--themes nya` to the capture command and `--theme nya` to th
 
 GitHub Pages serves a static build with its source revision recorded. [Deployment and rollback](../docs/HOSTING.md)
 
-Instrument Serif appears in the headings, set from the bundled roman and italic fonts by Rodrigo Fuenzalida and Jordan Egstad. [Typeface source](https://github.com/google/fonts/tree/main/ofl/instrumentserif) · [SIL Open Font License](fonts/OFL.txt)
+The homemade theme book uses Schoolbell by Font Diner and Freckle Face by Brian J. Bonislawsky. The crayon computer illustration was generated for this gallery during the AI-assisted modernization. Dani created the four original extension icons. [Schoolbell source](https://github.com/google/fonts/tree/main/apache/schoolbell) · [Apache license](fonts/Schoolbell-LICENSE.txt) · [Freckle Face source](https://github.com/google/fonts/tree/main/ofl/freckleface) · [SIL Open Font License](fonts/FreckleFace-OFL.txt)
