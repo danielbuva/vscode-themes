@@ -12,6 +12,11 @@ trap 'rm -rf "$temp_dir"' EXIT
 curl -fsSL --retry 3 "https://update.code.visualstudio.com/$1/linux-x64/stable" -o "$temp_dir/editor.tar.gz"
 echo "$sha  $temp_dir/editor.tar.gz" | sha256sum -c -
 tar -xzf "$temp_dir/editor.tar.gz" -C "$temp_dir"
+# Match the sandbox ownership that the system package sets at installation.
+if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
+  sudo chown root:root "$temp_dir/VSCode-linux-x64/chrome-sandbox"
+  sudo chmod 4755 "$temp_dir/VSCode-linux-x64/chrome-sandbox"
+fi
 export VSCODE_BIN="$temp_dir/VSCode-linux-x64/code"
 export VSCODE_CLI="$temp_dir/VSCode-linux-x64/bin/code"
 xvfb-run -a node tools/floor-smoke.mjs "$1" --package

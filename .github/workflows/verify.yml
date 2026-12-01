@@ -8,6 +8,9 @@ on:
 permissions:
   contents: read
 
+env:
+  DEBUG: pw:browser
+
 jobs:
   collection:
     runs-on: ubuntu-24.04
@@ -34,6 +37,8 @@ jobs:
           echo "7acdaf01a1d7a27c55828156ec3fdbe75b8e0809070fecd10de022c4982a0f16  $RUNNER_TEMP/code.tgz" | sha256sum -c -
           mkdir "$RUNNER_TEMP/editor"
           tar xzf "$RUNNER_TEMP/code.tgz" --strip-components=1 -C "$RUNNER_TEMP/editor"
+          sudo chown root:root "$RUNNER_TEMP/editor/chrome-sandbox"
+          sudo chmod 4755 "$RUNNER_TEMP/editor/chrome-sandbox"
           VSCODE_CLI="$RUNNER_TEMP/editor/bin/code" npm run test:install
       - name: Verify rendered workbench colors and syntax samples
         run: VSCODE_BIN="$RUNNER_TEMP/editor/code" xvfb-run -a -s "-screen 0 1600x1000x24" npm run visual
