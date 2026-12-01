@@ -1,14 +1,42 @@
 {
   "name": "vscode-themes",
   "private": true,
-  "description": "tooling for the themes in themes/* (each theme is published on its own)",
+  "description": "Build, verify, and preview four independently published VS Code color themes.",
   "type": "module",
   "scripts": {
-    "check": "node tools/check.mjs",
-    "shots": "node tools/shoot.mjs"
+    "validate": "node tools/check.mjs",
+    "check": "npm run validate",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "format": "node tools/format.mjs",
+    "format:check": "node tools/format.mjs --check",
+    "docs:generate": "node tools/readme-palette.mjs",
+    "docs:check": "node tools/readme-palette.mjs --check && node tools/marketplace.mjs --check",
+    "visual": "node tools/visual.mjs",
+    "visual:update": "node tools/visual.mjs --accept",
+    "shots": "node tools/shoot.mjs",
+    "preview:assets": "node tools/preview-captures.mjs",
+    "preview:build": "node tools/build-preview.mjs",
+    "package": "node tools/package.mjs",
+    "test:install": "node tools/package-install.mjs",
+    "release:check": "node tools/release-check.mjs",
+    "metrics:refresh": "node tools/marketplace.mjs --refresh",
+    "preview:deploy": "node tools/deploy-preview.mjs",
+    "test:preview": "node tools/test-preview.mjs"
   },
   "devDependencies": {
+    "@vscode/vsce": "4.1.1",
     "jsonc-parser": "3.3.1",
-    "playwright-core": "1.56.1"
+    "playwright-core": "1.56.1",
+    "pngjs": "7.0.0",
+    "yauzl": "3.4.0"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "license": "MIT",
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "11.0.10"
+    }
   }
 }
