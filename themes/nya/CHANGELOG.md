@@ -1,10 +1,6 @@
-# Change Log
+# Changelog
 
-All notable changes to the "nya" extension will be documented in this file.
-
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
-
-## [Unreleased]
+## 0.4.1 (unreleased)
 
 - Badge, button and quick-open match text is now pink-white, so it reads on the hot pink.
 - Terminal has its own palette (pinks, lavenders, soft pastel green and cyan) instead of VS Code's default blues and greens.
@@ -15,6 +11,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 - Night Owl leftovers are now nya colors: cream JSON strings, green markdown links, the gray-blue active tab, the brown suggest widget and gray borders.
 - Theme file reorganized; dead and duplicate rules removed (no visual change).
 
-## Initial release
+## Earlier editions · March 2023
 
-- Initial release
+- The first public series introduced bold keywords, lighter line numbers, a lavender selection and the pink icon. The Marketplace lists 0.0.1, 0.1.0, 0.2.0, 0.3.0, 0.3.1 and 0.4.0.
+- The 0.3.1 upload followed 0.4.0. The next candidate advances beyond both versions.

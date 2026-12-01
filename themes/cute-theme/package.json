@@ -1,8 +1,8 @@
 {
   "name": "cute-theme-hi",
   "displayName": "cute theme",
-  "description": "cute theme!",
-  "version": "0.0.1",
+  "description": "Bright candy syntax, a soft gray editor, and a butter-yellow tab. Dani’s first theme.",
+  "version": "0.0.2",
   "publisher": "dani",
   "repository": {
     "type": "git",
@@ -31,5 +31,22 @@
         "path": "./themes/cute theme-color-theme.json"
       }
     ]
-  }
+  },
+  "icon": "heart.png",
+  "bugs": {
+    "url": "https://github.com/danielbuva/vscode-themes/issues"
+  },
+  "files": [
+    "package.json",
+    "themes/cute theme-color-theme.json",
+    "heart.png",
+    "screenshots/overview.webp",
+    "README.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "colors.json",
+    "LICENSE"
+  ],
+  "license": "MIT"
 }
