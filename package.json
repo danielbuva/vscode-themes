@@ -1,0 +1,14 @@
+{
+  "name": "vscode-themes",
+  "private": true,
+  "description": "tooling for the themes in themes/* (each theme is published on its own)",
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "shots": "node tools/shoot.mjs"
+  },
+  "devDependencies": {
+    "jsonc-parser": "3.3.1",
+    "playwright-core": "1.56.1"
+  }
+}

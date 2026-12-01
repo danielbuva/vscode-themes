@@ -10,6 +10,8 @@ a pink theme.
 
 [install nya](https://marketplace.visualstudio.com/items?itemName=dani.nya)
 
+[design notes & palette](themes/nya/DESIGN.md)
+
 ![nya screenshot](themes/nya/screenshots/nya.jpg)
 
 ## danica
@@ -19,6 +21,8 @@ a pink theme.
 a purple theme co-designed with danica.
 
 [install danica](https://marketplace.visualstudio.com/items?itemName=dani.danica)
+
+[design notes & palette](themes/danica/DESIGN.md)
 
 ![danica screenshot](themes/danica/screenshots/danica.jpg)
 
@@ -30,6 +34,8 @@ a vivid black theme minus blue.
 
 [install laurent](https://marketplace.visualstudio.com/items?itemName=dani.laurent)
 
+[design notes & palette](themes/laurent/DESIGN.md)
+
 ![laurent screenshot](themes/laurent/screenshots/laurent.jpg)
 
 ## cute theme
@@ -40,4 +46,10 @@ my first theme, with bright colors on a soft gray editor.
 
 [install cute theme](https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi)
 
+[design notes & palette](themes/cute-theme/DESIGN.md)
+
 ![cute theme screenshot](themes/cute-theme/screenshots/cute-theme.png)
+
+## working on the themes
+
+The theme files are hand-edited JSON. `npm run check` validates them, and `node tools/format.mjs` keeps their layout consistent. `npm run shots` renders every theme in VS Code from the sample files in `fixtures/` (see [tools/README.md](tools/README.md)). Notes from the 2026 refinement pass are in [docs/REFINEMENT.md](docs/REFINEMENT.md).

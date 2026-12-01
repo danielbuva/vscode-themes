@@ -1,0 +1,20 @@
+# theme build settings
+name: cute-palette
+version: 2
+enabled: true
+themes:
+  - id: nya
+    base: &dark dark
+    accent: "#d421a7"
+    tags: [pink, soft]
+  - id: laurent
+    base: *dark
+    accent: '#ffb638'
+    contrast: 4.5
+    notes: |
+      vivid black theme,
+      minus blue
+outputs:
+  screenshots: ./screenshots
+  sizes: { width: 1400, height: 900 }
+  timeout: ~
