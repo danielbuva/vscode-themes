@@ -29,7 +29,7 @@ node tools/compare.mjs --before shots/previous --after shots/review
 
 Open `shots/compare.html` locally and click a thumbnail for its full-resolution capture. The complete suite contains 28 scenes per theme. It covers built-in grammars in 16 source files, the Explorer, tabs, one deliberate TypeScript error in Problems, integrated-terminal ANSI colors, command palette, search, Git decorations and a two-pane diff, settings, selection, hover, suggestions, peek, Markdown preview and the semantic inspector. Some files share language families. A Python or Rust screenshot demonstrates the shipped grammar, without third-party language servers.
 
-Each theme directory contains renderer metadata, source and fixture SHA-256 hashes, and full-size PNGs. Use a fresh output directory after changing inputs. The full-window scenes are intended for visual review. Window focus, Git activity and terminal state can introduce movement outside the gated crop. The [refinement contact sheets](comparisons) also preserve comparisons from the earlier design session.
+Each theme directory contains renderer metadata, source and fixture SHA-256 hashes, and full-size PNGs. Use a fresh output directory after changing inputs. The full-window scenes are intended for visual review. Window focus, Git activity and terminal state can introduce movement outside the gated crop. A repeat run of the four reference crops on macOS changed zero pixels. The resolved colors and styles also matched on Ubuntu 24.04 arm64 with Xvfb. The unit suite independently alters one pixel and one parameter color to exercise both failure paths. The [refinement contact sheets](comparisons) also preserve comparisons from the earlier design session.
 
 ## Accepting a change
 
