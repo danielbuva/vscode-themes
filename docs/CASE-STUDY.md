@@ -6,11 +6,13 @@ Dani published four themes under the same Marketplace account. Each began with a
 
 ## The bug a palette sheet would miss
 
-In cute theme, the editor foreground was already mauve. Yet ordinary Python identifiers nearly disappeared. A broad TextMate rule for `source` supplied `#cbcbcb` over the editor’s `#cecece` gray. Looking at the workbench foreground alone would have missed the problem.
+Cute theme shipped in 2022 with a mauve editor foreground. In the 2023 repository changes, ordinary Python identifiers nearly disappeared even though that setting still read mauve. Those changes never reached Marketplace 0.0.1. The design pass caught the regression while preparing the next release. A broad TextMate rule for `source` supplied `#cbcbcb` over the editor’s `#cecece` gray. Looking at the workbench foreground alone would have missed the problem.
 
 The refinement changed that rule to the mauve already in the theme, `#786078`. Relative-luminance contrast for that foreground and background went from **1.03:1 to 3.57:1**. In the comparison below, look at the names between the colored keywords and the punctuation. The orange keywords still measure **1.74:1**. Bright-on-gray syntax remains a deliberate limitation for readers who need stronger contrast. [Original theme file](https://github.com/danielbuva/vscode-themes/blob/862f21c7624254e00e996696845badfc9f46ec42/themes/cute-theme/themes/cute%20theme-color-theme.json) · [Refinement notes](REFINEMENT.md)
 
-![The same Python fixture before and after the source foreground change. The pale gray names on the left become legible mauve on the right.](comparisons/cute-theme-lang-palette_py.jpg)
+![The Python imports before refinement on the left and afterward on the right. The module names colorsys, dataclasses and typing become visible in mauve.](figures/cute-python-imports.png)
+
+Detail from the import block in the same Python file. [Full-size before/after capture](comparisons/cute-theme-lang-palette_py.jpg) · [Published package comparison](IMPACT.md#what-was-in-the-published-packages)
 
 ## What determines the color under the cursor?
 

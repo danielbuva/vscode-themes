@@ -2,7 +2,7 @@
 
 My first VS Code theme. A butter-yellow tab sits on a green strip, a mauve title bar frames the window, and candy colors land on soft gray. Its retro outlines come from VS Code’s high-contrast light base. Some syntax colors are deliberately low contrast.
 
-![cute theme’s gray editor, green tabs and candy-colored TypeScript](screenshots/overview.webp)
+![cute theme’s gray editor, mauve title bar and candy-colored TypeScript](screenshots/overview.webp)
 
 [Explore cute theme in the gallery](https://danielbuva.github.io/vscode-themes/?theme=cute-theme) · [Design notes and palette](DESIGN.md)
 

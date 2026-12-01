@@ -58,7 +58,7 @@ Leave off `-- nya` for the full collection. The archives go into `dist/` and the
 
 ## Add another theme
 
-- Create a directory under `themes/` with its own manifest, contributed JSONC, icon, README, changelog, design notes and applicable license notices. Give it a distinct publisher/name ID and picker label, choose the intended VS Code base and engine range, and list its distributable files in the manifest. For published themes, record the identity contract in `tools/check.mjs`.
+- Create a directory under `themes/` with its own manifest, contributed JSONC, icon, README, changelog, design notes and applicable license notices. Dani’s contributions to the collection and its tooling use the [MIT license](LICENSE). Keep the original notices for any upstream work you use. Give it a distinct publisher/name ID and picker label, choose the intended VS Code base and engine range, and list its distributable files in the manifest. For published themes, record the identity contract in `tools/check.mjs`.
 - Add the picker label to the capture harness and the theme’s short introduction to `site/catalog.mjs`. Add a gallery entry and install link to the root README. The root palette generator and packager discover the directory.
 - Capture the new theme, import its overview and scenes, review its resolved colors, and add regression baselines. Add the package and its minimum supported editor to any explicit CI matrix. Run the checks and packaging workflow above.
 - Verify the public listing and rights before enabling a distribution channel. Marketplace evidence is dated independently. [Impact record](docs/IMPACT.md) · [Provenance](docs/PROVENANCE.md)

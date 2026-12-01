@@ -11,7 +11,7 @@ little outfits i made for my editor, some with a little help from friends ✨
 
 | [laurent](https://danielbuva.github.io/vscode-themes/?theme=laurent) | [cute theme](https://danielbuva.github.io/vscode-themes/?theme=cute-theme) |
 | --- | --- |
-| [![TypeScript in amber, teal and pink against laurent’s near-black workbench](themes/laurent/screenshots/overview.webp)](https://danielbuva.github.io/vscode-themes/?theme=laurent) | [![TypeScript in candy colors, framed by cute theme’s gray editor and butter-yellow tab](themes/cute-theme/screenshots/overview.webp)](https://danielbuva.github.io/vscode-themes/?theme=cute-theme) |
+| [![TypeScript in amber, teal and pink against laurent’s near-black workbench](themes/laurent/screenshots/overview.webp)](https://danielbuva.github.io/vscode-themes/?theme=laurent) | [![Candy-colored TypeScript on gray in cute theme, with its mauve title bar and black status bar](themes/cute-theme/screenshots/overview.webp)](https://danielbuva.github.io/vscode-themes/?theme=cute-theme) |
 | A vivid black theme minus blue. The frame stays quiet, with lavender standing in for blue from function calls to the terminal. [Install laurent](https://marketplace.visualstudio.com/items?itemName=dani.laurent) · [Design notes](themes/laurent/DESIGN.md) | My first theme. A soft gray editor, candy-colored code and a tab that looks like a pat of butter. [Install cute theme](https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi) · [Design notes](themes/cute-theme/DESIGN.md) |
 
 Each picture shows the same TypeScript fixture in desktop VS Code. The gallery shows the refinements in this repository. The install links open the published Marketplace versions.
@@ -58,3 +58,5 @@ npm run package -- nya
 - To compare a change in the editor, use the [visual test guide](docs/VISUAL.md).
 - To build or release an individual VSIX, use the [release guide](docs/RELEASING.md).
 - For the project’s history, see the [refinement notes](docs/REFINEMENT.md), [Marketplace measurements](docs/IMPACT.md) and [credits and license record](docs/PROVENANCE.md).
+
+Dani’s contributions to the themes and the shared tooling and documentation are MIT licensed. Third-party materials keep their original notices. [License](LICENSE) · [Credits and provenance](docs/PROVENANCE.md)
