@@ -147,7 +147,7 @@ function render() {
   panels.replaceChildren(...visible.map((slug) => panel(slug, scene)));
   const names = visible.map((slug) => themes[slug].label).join(" and ");
   byId("status").textContent = `Showing ${scene.label} in ${names}.`;
-  document.title = `${names} · ${scene.label} · Editor wardrobe`;
+  document.title = `${names} · ${scene.label} · dani’s VS Code themes`;
 }
 
 byId("scene").addEventListener("change", (event) => change({ ...state, scene: event.target.value }));
