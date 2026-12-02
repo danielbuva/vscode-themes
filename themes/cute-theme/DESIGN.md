@@ -1,7 +1,7 @@
 # cute theme: design notes
 
-The first theme: bright candy colors on a soft gray editor, set in a chunky
-retro frame. It has a dark gray activity bar with blue icons and a gold
+Dani made this first theme for their own editor. Bright candy colors sit on a
+soft gray background inside a chunky retro frame. It has a dark gray activity bar with blue icons and a gold
 inactive state, a green tab strip with a butter-yellow active tab, a mauve
 title bar and a black status bar. It is built on VS Code's *high-contrast
 light* base (`uiTheme: hc-light`), which is part of its character. That base

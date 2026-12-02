@@ -1,6 +1,6 @@
 # Credits and source history
 
-Dani made the four editor themes and published them as `dani`. Danica co-designed the purple theme. Laurent is the theme's namesake. The imported commits keep the original color decisions, changes requested for legibility, screenshots and packaging history from 2022–23. The 2026 design session used Claude for the visual refinements and their documentation. Codex assisted with the collection tooling, release checks, preview and portfolio materials. [Original theme histories](https://github.com/danielbuva/vscode-themes/network) · [December design notes](REFINEMENT.md)
+Dani made nya, danica, and laurent for friends and cute theme for their own editor. Dani published the four themes as `dani`. Danica co-designed her theme, and Dani made laurent for Laurent. The imported commits keep the original color decisions, changes requested for legibility, screenshots and packaging history from 2022–23. The 2026 design session used Claude for the visual refinements and their documentation. Codex assisted with the collection tooling, release checks, preview and portfolio materials. [Original theme histories](https://github.com/danielbuva/vscode-themes/network) · [December design notes](REFINEMENT.md)
 
 ## The rules beneath the palettes
 

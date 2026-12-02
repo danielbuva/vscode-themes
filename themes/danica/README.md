@@ -1,6 +1,6 @@
 # danica
 
-Co-designed with Danica. On a grape background, lime names and calls are easy to follow through the file. Darker purple punctuation recedes. The cursor, errors and removed lines share an orange accent.
+I made this theme for Danica and co-designed it with her. On a grape background, lime names and calls are easy to follow through the file. Darker purple punctuation recedes. The cursor, errors and removed lines share an orange accent.
 
 ![danica’s grape workbench with lime identifiers, lilac strings and orange accents](screenshots/overview.webp)
 

@@ -1,6 +1,6 @@
 # vs code themes made for me and my friends!
 
-Dani published four themes under the same Marketplace account. Each began with a different brief. **nya** makes almost everything pink and uses type weight to keep keywords recognizable. **danica**, co-designed with Danica, sends punctuation into the background and brings names forward in lime. **laurent** puts vivid syntax in a charcoal frame with lavender anywhere blue might have slipped in. **cute theme**, Dani’s first, pairs candy-colored code with a gray desktop and a butter-yellow tab. The original question was artistic. Maintaining the four brings an engineering question with it. How do you tell when a change breaks a color someone relies on?
+Dani made nya, danica, and laurent for friends, and made cute theme for their own editor. Each began with a different brief. **nya** makes almost everything pink and uses type weight to keep keywords recognizable. **danica**, co-designed with Danica, sends punctuation into the background and brings names forward in lime. **laurent** puts vivid syntax in a charcoal frame with lavender anywhere blue might have slipped in. **cute theme**, Dani’s first, pairs candy-colored code with a gray desktop and a butter-yellow tab. The original question was artistic. Maintaining the four brings an engineering question with it. How do you tell when a change breaks a color someone relies on?
 
 [Compare nya and danica on the same file](https://danielbuva.github.io/vscode-themes/?theme=nya&compare=danica&scene=overview)
 
@@ -48,8 +48,8 @@ Dani created the original extensions and their four icons, and published the the
 
 **Short description**
 
-Four independently published VS Code themes by Dani, including a grape-and-lime theme co-designed with Danica. Explore the same code and workbench in all four, then follow a real contrast bug from a Python screenshot to the TextMate rule that caused it.
+Four independently published VS Code themes Dani made for friends and for their own editor. Danica co-designed the grape-and-lime theme that bears her name. Explore the same code and workbench in all four, then follow a real contrast bug from a Python screenshot to the TextMate rule that caused it.
 
 **Suggested résumé entry**
 
-Created and published four VS Code themes with 2,738 cumulative Marketplace installs as of December 2026. Consolidated maintenance with AI-assisted tooling for theme validation, desktop VS Code visual tests and independent VSIX packaging.
+Created and published four VS Code themes for friends and my own editor, with 2,738 cumulative Marketplace installs as of December 2026. Consolidated maintenance with AI-assisted tooling for theme validation, desktop VS Code visual tests and independent VSIX packaging.

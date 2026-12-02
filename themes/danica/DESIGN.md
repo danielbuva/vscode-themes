@@ -1,7 +1,7 @@
 # danica: design notes
 
-A purple theme co-designed with Danica: grape skins, with orange and lime as
-the two flavours on top. It was built from nya by moving every hue to
+Dani and Danica co-designed this purple theme for Danica. It pairs a grape
+background with orange and lime. It was built from nya by moving every hue to
 **270°** (purple) and choosing **33°** (orange) as the accent. Danica's own
 choices are what set it apart: keywords and punctuation recede into dark
 grape, while names and calls light up in lime green.

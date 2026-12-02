@@ -1,6 +1,6 @@
 # nya
 
-A little pink outfit for VS Code. Soft pinks carry most of the code, bold keywords break up a line, and a lavender selection floats over deep plum. The hot-pink status bar is the loud bit.
+A pink VS Code theme I made for friends. Soft pinks carry most of the code, bold keywords break up a line, and a lavender selection floats over deep plum. The hot-pink status bar is the loud bit.
 
 ![nya’s TypeScript editor, Explorer and Problems panel in pink on plum](screenshots/overview.webp)
 

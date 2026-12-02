@@ -2,19 +2,19 @@
 export const themes = {
   nya: {
     pairing: "Plum & pink",
-    note: "Hot pink frames a deep plum editor. Bold keywords give the soft pink syntax its rhythm.",
+    note: "Dani made nya for friends. Hot pink frames a deep plum editor. Bold keywords give the soft pink syntax its rhythm.",
   },
   danica: {
     pairing: "Grape & lime",
-    note: "Danica’s grape-and-lime theme tucks its punctuation into the background. Calls light up in green and numbers in orange.",
+    note: "Dani made this grape-and-lime theme for Danica and co-designed it with her. Dark purple punctuation recedes into the background. Calls light up in green and numbers in orange.",
   },
   laurent: {
     pairing: "Vivid, minus blue",
-    note: "A near-black frame leaves the color to the code. Lavender takes the place of blue, alongside amber, teal and pink.",
+    note: "Dani made this theme for Laurent. A near-black frame leaves the color to the code. Lavender takes the place of blue, alongside amber, teal and pink.",
   },
   "cute-theme": {
     pairing: "Candy on gray",
-    note: "Dani’s first theme wears a butter-yellow tab, a green tab strip and candy-bright syntax on soft gray.",
+    note: "Dani made their first theme for themselves. A butter-yellow tab sits on a green strip, with candy-bright code on soft gray.",
   },
 };
 

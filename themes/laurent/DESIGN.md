@@ -1,6 +1,6 @@
 # laurent: design notes
 
-A vivid black theme, minus blue. The chrome is almost colorless: near-black
+A vivid black theme Dani made for Laurent, minus blue. The chrome is almost colorless: near-black
 surfaces, gray text and one gray accent (`#aaaaaa`). All the color goes into
 the code, which uses vivid amber, pink, orange, green, teal and violet. Where a
 theme would normally use blue (functions, links, info, the "blue" ANSI slot),

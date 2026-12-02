@@ -1,4 +1,4 @@
-# Editor wardrobe
+# VS Code theme gallery
 
 The gallery shows screenshots of real VS Code windows. Every theme has the same workspace, languages and scenes. Open any image at full size to read the code or inspect the token details. Theme and comparison choices live in the URL, so a particular view can be shared.
 

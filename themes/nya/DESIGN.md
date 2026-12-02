@@ -1,6 +1,6 @@
 # nya: design notes
 
-A pink theme, unapologetically. The editor is a deep plum, the chrome is hot
+A pink theme Dani made for friends. The editor is a deep plum, the chrome is hot
 pink, and code is mostly soft pinks set apart by **bold** keywords rather than
 by many different hues. Purple and lavender are the only other colors that
 appear often.
