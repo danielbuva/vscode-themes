@@ -34,7 +34,8 @@ a:hover { text-decoration-thickness: 2px; }
 h1, h2, h3, h4, p, figure { margin: 0; }
 .mast-inner { display: flex; align-items: center; justify-content: space-between; min-height: 3.8rem; }
 .brand, .repo { font: 1.15rem/1 var(--hand); }
-.brand { text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: .35rem; text-decoration: none; }
+.brand-mark { font: 1.55rem/1 var(--hand); transform: rotate(12deg); }
 .intro { margin: .8rem 0 2.7rem; }
 h1 { font: 400 clamp(3.7rem, 6.5vw, 7.1rem)/1 var(--print); letter-spacing: -.035em; }
 .editor-word { display: block; font: 400 .51em/.95 var(--hand); margin-left: .12em; margin-bottom: .14em; }
