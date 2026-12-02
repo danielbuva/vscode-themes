@@ -1,6 +1,6 @@
 # vscode-themes
 
-little outfits i made for my editor, some with a little help from friends ✨
+I made nya, danica, and laurent for friends. I made cute theme for myself.
 
 ## nya
 

@@ -1,5 +1,5 @@
 # cute theme by dani
 
-using yo code generator!
+The first VS Code theme I made, for myself.
 
 **Enjoy!**

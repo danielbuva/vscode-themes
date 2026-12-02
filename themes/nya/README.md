@@ -1,5 +1,7 @@
 # nya ~ pink theme
 
+I made this pink theme for friends.
+
 
 
 

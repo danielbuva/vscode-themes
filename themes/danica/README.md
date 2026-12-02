@@ -1,6 +1,6 @@
 # danica ~ purple theme
 
-co-designed with danica
+I made this theme for Danica and co-designed it with her.
 
 ## screenshot
 

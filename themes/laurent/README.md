@@ -1,6 +1,6 @@
 # laurent ~ vivid theme
 
-vivid black theme minus blue
+A vivid black theme minus blue, made for Laurent.
 
 ## screenshot
 
