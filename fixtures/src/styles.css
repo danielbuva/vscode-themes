@@ -1,0 +1,35 @@
+@import url("reset.css");
+
+:root {
+  --pink: #ff478d;
+  --lavender: hsl(270deg 100% 68%);
+  --radius: 0.75rem;
+}
+
+/* soft cards */
+.swatches > li:not([hidden]),
+#top h1::after {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  padding: calc(var(--radius) * 2) 1.5em;
+  border: 1px solid rgb(255 71 141 / 40%);
+  border-radius: var(--radius);
+  font-family: "Iosevka", monospace;
+  transition: transform 120ms ease-in-out !important;
+}
+
+.card--selected:hover {
+  transform: translateY(-2px) scale(1.02);
+  color: var(--pink, #ff478d);
+}
+
+@media (prefers-color-scheme: dark) and (min-width: 640px) {
+  body {
+    background: linear-gradient(to bottom, #28011e, #190231);
+  }
+}
+
+@keyframes wiggle {
+  from { rotate: -2deg; }
+  to { rotate: 2deg; }
+}

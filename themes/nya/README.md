@@ -1,12 +1,19 @@
-# nya ~ pink theme
+# nya
 
-I made this pink theme for friends.
+A pink VS Code theme I made for friends. Soft pinks carry most of the code, bold keywords break up a line, and a lavender selection floats over deep plum. The hot-pink status bar is the loud bit.
 
+![nya’s TypeScript editor, Explorer and Problems panel in pink on plum](screenshots/overview.webp)
 
+[Explore nya in the gallery](https://danielbuva.github.io/vscode-themes/?theme=nya) · [Design notes and palette](DESIGN.md)
 
+## Install
 
-## screenshot
+Use the Marketplace’s **Install** button or run the command below.
 
-<p align="center"><img src="https://raw.githubusercontent.com/danielbuva/vscode-themes/main/themes/nya/screenshots/nya.jpg" alt="nya screenshot"></p>
+```sh
+code --install-extension dani.nya
+```
 
-**Enjoy!**
+Open **Preferences: Color Theme** in the Command Palette, then choose **nya**. This extension declares VS Code 1.76.0 as its minimum version.
+
+[Changelog](CHANGELOG.md) · [The other themes](https://github.com/danielbuva/vscode-themes)

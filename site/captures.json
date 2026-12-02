@@ -1,0 +1,242 @@
+{
+  "nya": {
+    "renderer": {
+      "version": "1.148.0",
+      "commit": "661626d0e72f97806550790a98fb87116c9db825",
+      "os": "darwin",
+      "arch": "arm64",
+      "osRelease": "25.6.0",
+      "font": "Menlo",
+      "fontSHA256": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6",
+      "width": 1440,
+      "height": 900,
+      "pixelRatio": 1
+    },
+    "captureHarness": "35267fa779318659a72cb1a90b612f2220573675ff89f0739eb89627ae0bc5ec",
+    "contribution": {
+      "label": "nya",
+      "uiTheme": "vs-dark",
+      "path": "./themes/nya-color-theme.json"
+    },
+    "inputs": {
+      "themes/nya/themes/nya-color-theme.json": "5baefabefe4dcae445d490eabd8e81a48ea7af5afc86e71a8490fdf346404611",
+      "fixtures/src/Palette.java": "a9ca122dc963469e3630dd3c1d0af71cfefb824c20961e746a2b1922a9e5a4af",
+      "fixtures/src/README.md": "739469be72d133e66ddd0322ea0d093f2b983a81778be1ccdcb3e9a7c7b32f89",
+      "fixtures/src/blend.c": "ad5bb691c16f878ef04147aad333c8c788365c473a1d94fefc0e8ee2c8b0940a",
+      "fixtures/src/build.sh": "8f9b0bc2a9d1df9aed6fb5a203f2beb25154c5473d08b994e7c4a5d3d7b98220",
+      "fixtures/src/canvas.cpp": "9afaf664b27ade915e2f2bbd5b20319b29cd9e33862393bfa14acdd3db9f0797",
+      "fixtures/src/component.tsx": "fec5bb1101a7a236ebffe096a63a83d445569fe077a89be083188cdad5e70dbc",
+      "fixtures/src/config.yaml": "1dec77e55ffa21726216306ae2cd9d66ba318ceebbb023c4eefab6832ed1be93",
+      "fixtures/src/index.html": "a04e96b982dae94fe4c1771a0244d043a329e3d7caa898584b5cf42f8a58292a",
+      "fixtures/src/package.json": "566f00e6fd4bbe8a507715a37703ffc9ede736ace5e76738819ebbb9d9f63858",
+      "fixtures/src/palette.go": "114b9429c45d3ed2dec8caa4941dfac59cd4067af7da26922815e5f626be6633",
+      "fixtures/src/palette.py": "6d014b9588b4603ef7cdb21d9d6a11b98a3a02c71d8cf4f3cf66365126aa8d17",
+      "fixtures/src/palette.rs": "2994e4a8076908cac671013288e1e1824a67197229e75bf4ec01f2d9576febb5",
+      "fixtures/src/palette.ts": "12513f5cc29d8e6194ec446fde710344f07f30153378881e36d43014673329f3",
+      "fixtures/src/queries.sql": "3c4fa0b742fd3c35e8cb739193e35e1c211679338f6c6c79f52021bbd2adb217",
+      "fixtures/src/react.d.ts": "1b37b448a5d08ab4f7d4e61951855a6081b98cecd67b10ceb389b4fe03ebead5",
+      "fixtures/src/script.js": "10eaf6db1d8012862ea89403790afa907894d09c5d067be0625b45806d8dcae8",
+      "fixtures/src/styles.css": "74d3116686ada5f86d40f71a24de0853f17a1d0a37650c5e35c98118f934357f",
+      "fixtures/tsconfig.json": "ba65aeee357d1643e5e41a770f04c925e79ec177ea099b2fd40bd118319bc9c4",
+      "tools/ansi.sh": "9d7d0414eb6d07b0c1ea0ea64274a24efa6337d5bcffb30fdc462320b451926f"
+    },
+    "assets": {
+      "overview": "1de4b400d656ea3498b6b56b112610bbbd2d8396e7bda09db8c0f3cdb4e9f845",
+      "semantic": "ffbd02628408b39c1297af41e38a3413625f498b86046de2cf011d14284c9b6a",
+      "terminal": "b18eb36a74f5e3d283c39848f9ce8e3ac833bec831f372e23f5ec20204069052",
+      "diff": "d0a0c64ce0f0a541a365f2da468548d05214b1158221fefaa2245385cc5633f8",
+      "palette": "85d0bb2f8c052d4949b156b6629d42bff842c543e38ae7d5ed2f4bacc4b42bc6",
+      "search": "304c2cda1dd88d2cd30471e1f3a300f5ddaa42734844eac5eadc498a88ae0cd3",
+      "settings": "535c989b61729c6d2688b1f0ab99b81e5f398ea2b36c838d2b39ff0c0069d9d5",
+      "lang-palette_ts": "6da5e61f93c73b9cb85237f35e5bf98bcbfeae583a422924240d7959a878a3c2",
+      "lang-component_tsx": "1957f9f9d8ea9cf283d437068c058e11b19384995d50206506e5ea2ca9fc859f",
+      "lang-palette_py": "e44bd95553ed514860a5067ca84a9ccf17f8255b76a7e4395adc74be1feb1369",
+      "lang-palette_rs": "0d761bfdc6bc49045a13ae0a573bc881327c26187f7607863550d0afb5f7d2f6",
+      "lang-styles_css": "dbf459603b867cf0b571a89318f4a7d4bd40df6704b17590bd58698d1cabfa1a"
+    },
+    "icon": {
+      "source": "54f0beea91a298d8b826fb41c0ef838f470d0f22e88984adef103ea53cd7ddec",
+      "asset": "cc7e2f9faa028fa6868c1b1ae1780c105199bc4b268ead8983c9d29e0a0fd8d0"
+    }
+  },
+  "danica": {
+    "renderer": {
+      "version": "1.148.0",
+      "commit": "661626d0e72f97806550790a98fb87116c9db825",
+      "os": "darwin",
+      "arch": "arm64",
+      "osRelease": "25.6.0",
+      "font": "Menlo",
+      "fontSHA256": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6",
+      "width": 1440,
+      "height": 900,
+      "pixelRatio": 1
+    },
+    "captureHarness": "35267fa779318659a72cb1a90b612f2220573675ff89f0739eb89627ae0bc5ec",
+    "contribution": {
+      "label": "danica",
+      "uiTheme": "vs-dark",
+      "path": "./themes/danica-color-theme.json"
+    },
+    "inputs": {
+      "themes/danica/themes/danica-color-theme.json": "21a70fc9d87c30ee07cb00812abf558af487267da5a03012ac8907a72e0ea93c",
+      "fixtures/src/Palette.java": "a9ca122dc963469e3630dd3c1d0af71cfefb824c20961e746a2b1922a9e5a4af",
+      "fixtures/src/README.md": "739469be72d133e66ddd0322ea0d093f2b983a81778be1ccdcb3e9a7c7b32f89",
+      "fixtures/src/blend.c": "ad5bb691c16f878ef04147aad333c8c788365c473a1d94fefc0e8ee2c8b0940a",
+      "fixtures/src/build.sh": "8f9b0bc2a9d1df9aed6fb5a203f2beb25154c5473d08b994e7c4a5d3d7b98220",
+      "fixtures/src/canvas.cpp": "9afaf664b27ade915e2f2bbd5b20319b29cd9e33862393bfa14acdd3db9f0797",
+      "fixtures/src/component.tsx": "fec5bb1101a7a236ebffe096a63a83d445569fe077a89be083188cdad5e70dbc",
+      "fixtures/src/config.yaml": "1dec77e55ffa21726216306ae2cd9d66ba318ceebbb023c4eefab6832ed1be93",
+      "fixtures/src/index.html": "a04e96b982dae94fe4c1771a0244d043a329e3d7caa898584b5cf42f8a58292a",
+      "fixtures/src/package.json": "566f00e6fd4bbe8a507715a37703ffc9ede736ace5e76738819ebbb9d9f63858",
+      "fixtures/src/palette.go": "114b9429c45d3ed2dec8caa4941dfac59cd4067af7da26922815e5f626be6633",
+      "fixtures/src/palette.py": "6d014b9588b4603ef7cdb21d9d6a11b98a3a02c71d8cf4f3cf66365126aa8d17",
+      "fixtures/src/palette.rs": "2994e4a8076908cac671013288e1e1824a67197229e75bf4ec01f2d9576febb5",
+      "fixtures/src/palette.ts": "12513f5cc29d8e6194ec446fde710344f07f30153378881e36d43014673329f3",
+      "fixtures/src/queries.sql": "3c4fa0b742fd3c35e8cb739193e35e1c211679338f6c6c79f52021bbd2adb217",
+      "fixtures/src/react.d.ts": "1b37b448a5d08ab4f7d4e61951855a6081b98cecd67b10ceb389b4fe03ebead5",
+      "fixtures/src/script.js": "10eaf6db1d8012862ea89403790afa907894d09c5d067be0625b45806d8dcae8",
+      "fixtures/src/styles.css": "74d3116686ada5f86d40f71a24de0853f17a1d0a37650c5e35c98118f934357f",
+      "fixtures/tsconfig.json": "ba65aeee357d1643e5e41a770f04c925e79ec177ea099b2fd40bd118319bc9c4",
+      "tools/ansi.sh": "9d7d0414eb6d07b0c1ea0ea64274a24efa6337d5bcffb30fdc462320b451926f"
+    },
+    "assets": {
+      "overview": "74130a83e5a614581aa8a57cc389873d99a1f9d04dec39d9f42f648c5879469f",
+      "semantic": "0b62505cee681acb81f041f22f9055d8942de9b62fd8193b199724e6b3d739d2",
+      "terminal": "420a3d7892deb11e47bea2a116cc738d8237627e47fcb6e7e97887a7c5e3a405",
+      "diff": "455c2eb4e9fda7c50e4a270d4c08c42f589b3499674684a75ef1778e18f45aeb",
+      "palette": "0bdd2aa197ba5e50cfe6c84c96170942bfc42ee5a2ee96b23fd2c54b861631e5",
+      "search": "e8bc71b31920ab4001f42650fa5b7babb72c2f06e6bf6f9227dbd053aeb1beb2",
+      "settings": "b3a906193b5e5764bc8a3cea82bb7bbe4d1279b738cffeb96a0097f596e88c0d",
+      "lang-palette_ts": "a0e00066ebdd31eaa80a6bcb5d35fa155080e7f18b304f579f2cc2f3225148de",
+      "lang-component_tsx": "b12f71a02a890fd46fd2c574de2273cd4d820116fc822e4c360fcf1b67e1be7c",
+      "lang-palette_py": "9d730e0994e581ef1beba3f8a7d48d1ba94f179ef3e3b15b296394c84c750727",
+      "lang-palette_rs": "7260c2a38e2abaee205123c29426d5fba419251b29012033dff74578644d076a",
+      "lang-styles_css": "2d99bc3f6f67fe72545b5bafd316f68264f6fcc306cce2749619811d5845b50f"
+    },
+    "icon": {
+      "source": "028f839b37bee100e87abb676ce4420d1da88f7d50cd5a6e519b099a22ee1b03",
+      "asset": "74803a785940350a986b8aeca4a631f697e106b4a88530775f6d10bed6b0efbe"
+    }
+  },
+  "laurent": {
+    "renderer": {
+      "version": "1.148.0",
+      "commit": "661626d0e72f97806550790a98fb87116c9db825",
+      "os": "darwin",
+      "arch": "arm64",
+      "osRelease": "25.6.0",
+      "font": "Menlo",
+      "fontSHA256": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6",
+      "width": 1440,
+      "height": 900,
+      "pixelRatio": 1
+    },
+    "captureHarness": "35267fa779318659a72cb1a90b612f2220573675ff89f0739eb89627ae0bc5ec",
+    "contribution": {
+      "label": "laurent",
+      "uiTheme": "vs-dark",
+      "path": "./themes/laurent-color-theme.json"
+    },
+    "inputs": {
+      "themes/laurent/themes/laurent-color-theme.json": "a4bbdb8a43559f1e8ba2c5e7d19034caf8866b9450f9dbe21fea15181b972d93",
+      "fixtures/src/Palette.java": "a9ca122dc963469e3630dd3c1d0af71cfefb824c20961e746a2b1922a9e5a4af",
+      "fixtures/src/README.md": "739469be72d133e66ddd0322ea0d093f2b983a81778be1ccdcb3e9a7c7b32f89",
+      "fixtures/src/blend.c": "ad5bb691c16f878ef04147aad333c8c788365c473a1d94fefc0e8ee2c8b0940a",
+      "fixtures/src/build.sh": "8f9b0bc2a9d1df9aed6fb5a203f2beb25154c5473d08b994e7c4a5d3d7b98220",
+      "fixtures/src/canvas.cpp": "9afaf664b27ade915e2f2bbd5b20319b29cd9e33862393bfa14acdd3db9f0797",
+      "fixtures/src/component.tsx": "fec5bb1101a7a236ebffe096a63a83d445569fe077a89be083188cdad5e70dbc",
+      "fixtures/src/config.yaml": "1dec77e55ffa21726216306ae2cd9d66ba318ceebbb023c4eefab6832ed1be93",
+      "fixtures/src/index.html": "a04e96b982dae94fe4c1771a0244d043a329e3d7caa898584b5cf42f8a58292a",
+      "fixtures/src/package.json": "566f00e6fd4bbe8a507715a37703ffc9ede736ace5e76738819ebbb9d9f63858",
+      "fixtures/src/palette.go": "114b9429c45d3ed2dec8caa4941dfac59cd4067af7da26922815e5f626be6633",
+      "fixtures/src/palette.py": "6d014b9588b4603ef7cdb21d9d6a11b98a3a02c71d8cf4f3cf66365126aa8d17",
+      "fixtures/src/palette.rs": "2994e4a8076908cac671013288e1e1824a67197229e75bf4ec01f2d9576febb5",
+      "fixtures/src/palette.ts": "12513f5cc29d8e6194ec446fde710344f07f30153378881e36d43014673329f3",
+      "fixtures/src/queries.sql": "3c4fa0b742fd3c35e8cb739193e35e1c211679338f6c6c79f52021bbd2adb217",
+      "fixtures/src/react.d.ts": "1b37b448a5d08ab4f7d4e61951855a6081b98cecd67b10ceb389b4fe03ebead5",
+      "fixtures/src/script.js": "10eaf6db1d8012862ea89403790afa907894d09c5d067be0625b45806d8dcae8",
+      "fixtures/src/styles.css": "74d3116686ada5f86d40f71a24de0853f17a1d0a37650c5e35c98118f934357f",
+      "fixtures/tsconfig.json": "ba65aeee357d1643e5e41a770f04c925e79ec177ea099b2fd40bd118319bc9c4",
+      "tools/ansi.sh": "9d7d0414eb6d07b0c1ea0ea64274a24efa6337d5bcffb30fdc462320b451926f"
+    },
+    "assets": {
+      "overview": "6bc330d2019613ab9b02eefef5e44f54b42838420792ffa9edc6f306b47e1ecf",
+      "semantic": "3e438a647207adfde8b03f595c920195ee381c0dd1129d333f0ea3180906cfdf",
+      "terminal": "6c4d81c13e2a0d022bc7988caff7d83d681afdd8c5cf31095f03ba7b99bb74b3",
+      "diff": "b796eef4ba9adeb02890b439dcca3b449dd63acf2ba25aa5e7b94b5a93b2f77b",
+      "palette": "b0cf830c5fbe1ec4f477455fd00ca6fde2bd456ebd815d520be71216110709ab",
+      "search": "998323128a464c8d1d46b47a1c3e7f77c2adbb97d8ccf5afc189d7e169678444",
+      "settings": "b2aea83c2396715a09a6448d78d1ccff52f5816eb03de6ea069c790d139d5ce2",
+      "lang-palette_ts": "9d3e8917bee78b39633513560a2e9d0c5da2119e59338e95c131428d6241d1bf",
+      "lang-component_tsx": "6b48dd3523f537f64d84138ada0388fd80daa707a704a7cccf595695f8ea9f7b",
+      "lang-palette_py": "52a673df5ee3b74fbe1ded66654f9a9dfb149def4da809c6981853132b57c52a",
+      "lang-palette_rs": "51a42790903a2f09cde321131f8aabf2ab9fd7d9eb92a72239365c28d7486092",
+      "lang-styles_css": "ee3ec5451f436f7812075dc29ac452e88e0d2b0da60a2fef8d42e04407e04582"
+    },
+    "icon": {
+      "source": "20362a64ffb529486740815b0aadf42909c74f5ddefbaf65b797d7ef6cb786d4",
+      "asset": "7acae202fb156d1e21780d77caf4dd899db6d542e72c40192a2b3b07629b4b1d"
+    }
+  },
+  "cute-theme": {
+    "renderer": {
+      "version": "1.148.0",
+      "commit": "661626d0e72f97806550790a98fb87116c9db825",
+      "os": "darwin",
+      "arch": "arm64",
+      "osRelease": "25.6.0",
+      "font": "Menlo",
+      "fontSHA256": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6",
+      "width": 1440,
+      "height": 900,
+      "pixelRatio": 1
+    },
+    "captureHarness": "35267fa779318659a72cb1a90b612f2220573675ff89f0739eb89627ae0bc5ec",
+    "contribution": {
+      "label": "cute theme",
+      "uiTheme": "hc-light",
+      "path": "./themes/cute theme-color-theme.json"
+    },
+    "inputs": {
+      "themes/cute-theme/themes/cute theme-color-theme.json": "353a2ceb799c11b035c59843a61c48500fe477c0bda52d41231c75292d9c1094",
+      "fixtures/src/Palette.java": "a9ca122dc963469e3630dd3c1d0af71cfefb824c20961e746a2b1922a9e5a4af",
+      "fixtures/src/README.md": "739469be72d133e66ddd0322ea0d093f2b983a81778be1ccdcb3e9a7c7b32f89",
+      "fixtures/src/blend.c": "ad5bb691c16f878ef04147aad333c8c788365c473a1d94fefc0e8ee2c8b0940a",
+      "fixtures/src/build.sh": "8f9b0bc2a9d1df9aed6fb5a203f2beb25154c5473d08b994e7c4a5d3d7b98220",
+      "fixtures/src/canvas.cpp": "9afaf664b27ade915e2f2bbd5b20319b29cd9e33862393bfa14acdd3db9f0797",
+      "fixtures/src/component.tsx": "fec5bb1101a7a236ebffe096a63a83d445569fe077a89be083188cdad5e70dbc",
+      "fixtures/src/config.yaml": "1dec77e55ffa21726216306ae2cd9d66ba318ceebbb023c4eefab6832ed1be93",
+      "fixtures/src/index.html": "a04e96b982dae94fe4c1771a0244d043a329e3d7caa898584b5cf42f8a58292a",
+      "fixtures/src/package.json": "566f00e6fd4bbe8a507715a37703ffc9ede736ace5e76738819ebbb9d9f63858",
+      "fixtures/src/palette.go": "114b9429c45d3ed2dec8caa4941dfac59cd4067af7da26922815e5f626be6633",
+      "fixtures/src/palette.py": "6d014b9588b4603ef7cdb21d9d6a11b98a3a02c71d8cf4f3cf66365126aa8d17",
+      "fixtures/src/palette.rs": "2994e4a8076908cac671013288e1e1824a67197229e75bf4ec01f2d9576febb5",
+      "fixtures/src/palette.ts": "12513f5cc29d8e6194ec446fde710344f07f30153378881e36d43014673329f3",
+      "fixtures/src/queries.sql": "3c4fa0b742fd3c35e8cb739193e35e1c211679338f6c6c79f52021bbd2adb217",
+      "fixtures/src/react.d.ts": "1b37b448a5d08ab4f7d4e61951855a6081b98cecd67b10ceb389b4fe03ebead5",
+      "fixtures/src/script.js": "10eaf6db1d8012862ea89403790afa907894d09c5d067be0625b45806d8dcae8",
+      "fixtures/src/styles.css": "74d3116686ada5f86d40f71a24de0853f17a1d0a37650c5e35c98118f934357f",
+      "fixtures/tsconfig.json": "ba65aeee357d1643e5e41a770f04c925e79ec177ea099b2fd40bd118319bc9c4",
+      "tools/ansi.sh": "9d7d0414eb6d07b0c1ea0ea64274a24efa6337d5bcffb30fdc462320b451926f"
+    },
+    "assets": {
+      "overview": "0970af05f6a648b70d957b366820d3de11f64d8c28f4a57dd54d2392baee1447",
+      "semantic": "29e73c6db3b4b746a4444d090f39d0d21d1a3c4dc4e11cd63b61449a533f270c",
+      "terminal": "cd9a871b50c8a03a9548ed2ffbe5846b75eccd1edafdcf4d1c0c677914d83e26",
+      "diff": "f417ad97fd414f81863dad9b77a190a59f38caaa21605f45c5fcd5a238ef1742",
+      "palette": "90c696b43f540399cac8b5bf4efbff6747cf184c0b755ed15984bf883dc29cb1",
+      "search": "8b5ec7e6e6f1967e8489f901cd308e4eab6eaf7e4d74cde074cf7daf9cdec308",
+      "settings": "c8e5dde383d3330803bc4b5db5083cd5a96c516c9b369f21f4543ea1279f48df",
+      "lang-palette_ts": "956165aa7676b6239a5bf8562e1c98de97a63775f2774e10d19fe1fa3aa82ff9",
+      "lang-component_tsx": "93243c8bd8f42c3cbba922d34f7e28ffa2b9da733d265d2c7cc8d460455e2954",
+      "lang-palette_py": "ed5f1e6a8a616d080a4eb9b7acf10dd1f7a57b86cba01b71fb6a3ff20cb6c615",
+      "lang-palette_rs": "250c8b0a0ebb3261c4f1b3aaa353ab39ac74db37c93dde7968ef798b014c6fd5",
+      "lang-styles_css": "750395436ea25c150da4b35a7fc6414b8750b897cb458ec00fbf72791df11ad1"
+    },
+    "icon": {
+      "source": "d3ece597f0425457b31e8cfbe4ce6858b0caa7f23973d2e23fd9470c08ff6033",
+      "asset": "f9f5804e1335b71e204a3630f7cba55fa645c0f6088f639d9d3e55888f315003"
+    }
+  }
+}

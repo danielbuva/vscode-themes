@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fafafa">
+    <meta name="description" content="Dani made nya, danica, and laurent for friends and cute theme for their own editor. Explore all four in real VS Code screenshots.">
+    <title>dani’s VS Code themes</title>
+    <link rel="icon" href="./icons/nya.webp">
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./catalog.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#viewer">Skip to editor preview</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="./" aria-label="dani’s color themes, home">
+          <span class="brand-mark" aria-hidden="true">✎</span>
+          <span>dani’s color themes</span>
+        </a>
+        <a class="repo" href="https://github.com/danielbuva/vscode-themes">GitHub</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <h1><span class="editor-word">vs code</span> themes</h1>
+        <p>vs code themes made for me and my friends!</p>
+      </div>
+      <noscript>
+        <p>Enable JavaScript to switch themes and compare scenes. Here is nya in the editor.</p>
+        <img src="./captures/nya/overview.webp" alt="VS Code in nya, with a deep plum editor and pink status bar" width="1440" height="900" style="width:100%;height:auto">
+        <p><a href="https://marketplace.visualstudio.com/items?itemName=dani.nya">Install nya</a> ·
+        <a href="https://marketplace.visualstudio.com/items?itemName=dani.danica">Install danica</a> ·
+        <a href="https://marketplace.visualstudio.com/items?itemName=dani.laurent">Install laurent</a> ·
+        <a href="https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi">Install cute theme</a></p>
+      </noscript>
+      <div id="gallery" hidden>
+        <div class="theme-picker" role="group" aria-label="Choose a theme" id="themes"></div>
+        <section id="viewer" aria-labelledby="viewer-heading" tabindex="-1">
+          <div class="toolbar">
+            <h2 id="viewer-heading">In the editor</h2>
+            <div class="controls">
+              <label for="scene">View <span class="select-wrap"><select id="scene"></select></span></label>
+              <label for="compare">Compare <span class="select-wrap"><select id="compare"></select></span></label>
+            </div>
+          </div>
+          <div class="panels" id="panels"></div>
+          <p role="status" class="sr-only" id="status"></p>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <a id="case-study" href="https://github.com/danielbuva/vscode-themes/blob/main/docs/CASE-STUDY.md">Engineering case study</a>
+    </footer>
+  </body>
+</html>

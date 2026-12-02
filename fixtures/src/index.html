@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>a little palette</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- swatches are filled in by script.js -->
+  </head>
+  <body class="theme theme--soft">
+    <header id="top">
+      <h1>palette &amp; friends</h1>
+      <nav><a href="#swatches" data-count="3">swatches</a></nav>
+    </header>
+    <main>
+      <ul class="swatches">
+        <li style="--hue: 330" hidden>bubblegum</li>
+        <li style="--hue: 270">lavender</li>
+      </ul>
+      <input type="text" placeholder="name a color" required />
+      <button type="submit" disabled>add</button>
+    </main>
+    <script type="module">
+      import { collect } from "./script.js";
+      document.querySelector("#top").dataset.ready = "true";
+    </script>
+  </body>
+</html>

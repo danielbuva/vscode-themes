@@ -1,8 +1,8 @@
 {
   "name": "danica",
   "displayName": "danica",
-  "description": "swag",
-  "version": "0.0.3",
+  "description": "A purple theme made for Danica and co-designed with her. Lilac strings, lime calls, and an orange cursor.",
+  "version": "0.0.4",
   "icon": "grape.png",
   "publisher": "dani",
   "repository": {
@@ -33,5 +33,20 @@
         "path": "./themes/danica-color-theme.json"
       }
     ]
-  }
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/danielbuva/vscode-themes/issues"
+  },
+  "files": [
+    "package.json",
+    "themes/danica-color-theme.json",
+    "grape.png",
+    "screenshots/overview.webp",
+    "README.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "LICENSE"
+  ]
 }
