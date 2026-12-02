@@ -1,1 +1,1 @@
-vscode-themes gallery ff9904c81b38f97dba51e14acbb0c1d62534e689
+vscode-themes gallery 350df5cc3470015e02240f2d066172ff3af921fc
