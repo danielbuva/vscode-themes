@@ -101,7 +101,7 @@ function build() {
   }
   fs.rmSync(output, { recursive: true, force: true }); // Dedicated build output.
   fs.mkdirSync(output, { recursive: true });
-  for (const file of ["index.html", "app.js", "style.css", "fonts", "icons"]) {
+  for (const file of ["app.js", "style.css", "fonts", "icons"]) {
     fs.cpSync(path.join(root, "site", file), path.join(output, file), { recursive: true });
   }
   for (const slug of Object.keys(themes)) {
@@ -112,6 +112,10 @@ function build() {
   }
   const revision = spawnSync("git", ["rev-parse", "HEAD"], { cwd: root, encoding: "utf8" }).stdout?.trim();
   const ref = /^[a-f0-9]{40}$/.test(revision ?? "") ? revision : "main";
+  // Keep cached CSS and JavaScript in step with the deployed HTML.
+  const html = fs.readFileSync(path.join(root, "site/index.html"), "utf8")
+    .replace(/"(\.\/(?:style\.css|catalog\.js|app\.js))"/g, `"$1?v=${ref.slice(0, 12)}"`);
+  fs.writeFileSync(path.join(output, "index.html"), html);
   fs.writeFileSync(path.join(output, "catalog.js"), `window.gallery = ${JSON.stringify({ themes: catalog, scenes, ref })};\n`);
   console.log(`Built ${Object.keys(themes).length} themes × ${scenes.length} real editor views in dist/preview/`);
 }
