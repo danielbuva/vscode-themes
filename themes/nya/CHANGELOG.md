@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.1 (unreleased)
+## 0.4.1 · 2026-12-01
 
 - Badge, button and quick-open match text is now pink-white, so it reads on the hot pink.
 - Terminal has its own palette (pinks, lavenders, soft pastel green and cyan) instead of VS Code's default blues and greens.

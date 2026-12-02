@@ -6,9 +6,9 @@ A release updates one existing listing under the publisher `dani`. Each theme di
 
 Use a patch for fixes, a minor for a deliberate expansion in coverage, and a major for a breaking change such as raising the minimum editor version. Keep the publisher, extension name, theme label and base theme stable. People may have the label in settings, profiles, and workspace customizations. Older versions of VS Code inherit their own defaults for UI surfaces that they implement.
 
-The original import tags mirror public version numbers. Two imported manifests trail those tags. Check the live listing every time. This branch prepares the following independent candidates.
+The original import tags mirror public version numbers. Two imported manifests trail those tags. Check the live listing every time. The first releases built with this workflow used the following versions.
 
-| Directory | Extension ID | Imported manifest | Latest public on 2026-12-01 | Candidate | Minimum editor |
+| Directory | Extension ID | Imported manifest | Prior Marketplace version | Released version | Minimum editor |
 | --- | --- | --- | --- | --- | --- |
 | nya | dani.nya | 0.3.1 | 0.4.0 | 0.4.1 | 1.76.0 |
 | danica | dani.danica | 0.0.3 | 0.0.3 | 0.0.4 | 1.76.0 |

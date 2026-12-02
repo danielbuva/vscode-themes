@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.0.4 (unreleased)
+## 0.0.4 · 2026-12-01
 
 - Removed lines in diffs and merge markers were invisible; they now use orange (danica's error color) and lime.
 - Terminal has its own palette (grape, lime, orange-leaning red, lilacs) instead of VS Code's defaults.

@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-01T22:04:46.095Z",
+  "measuredAt": "2026-12-02T05:55:12.604Z",
   "extensions": [
     {
       "id": "dani.cute-theme-hi",
@@ -7,10 +7,14 @@
       "installs": 2211,
       "averageRating": null,
       "ratingCount": 0,
-      "latestVersion": "0.0.1",
+      "latestVersion": "0.0.2",
       "engine": "^1.69.0",
       "firstPublished": "2022-08-02T05:52:55.71Z",
       "releases": [
+        {
+          "version": "0.0.2",
+          "lastUpdated": "2026-12-02T05:50:20.107Z"
+        },
         {
           "version": "0.0.1",
           "lastUpdated": "2022-08-02T05:55:16.12Z"
@@ -25,10 +29,14 @@
       "installs": 118,
       "averageRating": null,
       "ratingCount": 0,
-      "latestVersion": "0.0.3",
+      "latestVersion": "0.0.4",
       "engine": "^1.76.0",
       "firstPublished": "2023-03-12T07:56:26.543Z",
       "releases": [
+        {
+          "version": "0.0.4",
+          "lastUpdated": "2026-12-02T05:53:07.6Z"
+        },
         {
           "version": "0.0.3",
           "lastUpdated": "2023-03-13T00:55:28.89Z"
@@ -51,10 +59,14 @@
       "installs": 57,
       "averageRating": null,
       "ratingCount": 0,
-      "latestVersion": "0.0.2",
+      "latestVersion": "0.0.3",
       "engine": "^1.76.0",
       "firstPublished": "2023-03-23T00:10:36.283Z",
       "releases": [
+        {
+          "version": "0.0.3",
+          "lastUpdated": "2026-12-02T05:54:26.333Z"
+        },
         {
           "version": "0.0.2",
           "lastUpdated": "2023-03-23T00:22:14.533Z"
@@ -73,10 +85,14 @@
       "installs": 352,
       "averageRating": null,
       "ratingCount": 0,
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.1",
       "engine": "^1.76.0",
       "firstPublished": "2023-03-10T07:55:12.43Z",
       "releases": [
+        {
+          "version": "0.4.1",
+          "lastUpdated": "2026-12-02T05:50:49.213Z"
+        },
         {
           "version": "0.4.0",
           "lastUpdated": "2023-03-10T22:11:09.953Z"

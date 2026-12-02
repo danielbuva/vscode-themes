@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.0.2 (unreleased)
+## 0.0.2 · 2026-12-01
 
 - The TypeScript language service can now color symbols using nine semantic rules. The underlying TextMate rules incorporate the previously unpublished 2023 syntax work.
 - Mauve identifiers stay legible on the soft gray editor. The selected text background now uses rose, the active line number is pink, and keyboard focus has a visible navy outline.

@@ -1,14 +1,14 @@
 # Marketplace record
 
 <!-- marketplace:start -->
-On **2026-12-01 UTC**, the 4 listings reported **2,738 cumulative installs** in total.
+On **2026-12-02 UTC**, the 4 listings reported **2,738 cumulative installs** in total.
 
 | Extension | Installs | Average stars | Ratings | Reviews | Highest stable version | VS Code engine |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
-| [dani.cute-theme-hi](https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi) | 2,211 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/cute-theme-hi/reviews?api-version=7.2-preview.1) | 0.0.1 | `^1.69.0` |
-| [dani.danica](https://marketplace.visualstudio.com/items?itemName=dani.danica) | 118 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/danica/reviews?api-version=7.2-preview.1) | 0.0.3 | `^1.76.0` |
-| [dani.laurent](https://marketplace.visualstudio.com/items?itemName=dani.laurent) | 57 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/laurent/reviews?api-version=7.2-preview.1) | 0.0.2 | `^1.76.0` |
-| [dani.nya](https://marketplace.visualstudio.com/items?itemName=dani.nya) | 352 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/nya/reviews?api-version=7.2-preview.1) | 0.4.0 | `^1.76.0` |
+| [dani.cute-theme-hi](https://marketplace.visualstudio.com/items?itemName=dani.cute-theme-hi) | 2,211 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/cute-theme-hi/reviews?api-version=7.2-preview.1) | 0.0.2 | `^1.69.0` |
+| [dani.danica](https://marketplace.visualstudio.com/items?itemName=dani.danica) | 118 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/danica/reviews?api-version=7.2-preview.1) | 0.0.4 | `^1.76.0` |
+| [dani.laurent](https://marketplace.visualstudio.com/items?itemName=dani.laurent) | 57 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/laurent/reviews?api-version=7.2-preview.1) | 0.0.3 | `^1.76.0` |
+| [dani.nya](https://marketplace.visualstudio.com/items?itemName=dani.nya) | 352 | — | 0 | [0](https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dani/extensions/nya/reviews?api-version=7.2-preview.1) | 0.4.1 | `^1.76.0` |
 <!-- marketplace:end -->
 
 The Gallery's `install` field counts installations over time. These figures cannot measure how many people use a theme today, or how many installed several of the four. A dash in the stars column means the Gallery supplied no arithmetic average. Its separate `weightedRating` statistic is a ranking signal and is excluded.

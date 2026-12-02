@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.0.3 (unreleased)
+## 0.0.3 · 2026-12-01
 
 - No more blue: info squiggles, symbol icons and the source control graph use lavender and the syntax colors.
 - Terminal "black" is visible on the background, and "bright black" is gray instead of lavender.
