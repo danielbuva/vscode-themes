@@ -1,6 +1,6 @@
 # vs code themes made for me and my friends!
 
-Dani made nya, danica, and laurent for friends, and made cute theme for their own editor. Each began with a different brief. **nya** makes almost everything pink and uses type weight to keep keywords recognizable. **danica**, co-designed with Danica, sends punctuation into the background and brings names forward in lime. **laurent** puts vivid syntax in a charcoal frame with lavender anywhere blue might have slipped in. **cute theme**, Dani’s first, pairs candy-colored code with a gray desktop and a butter-yellow tab. The original question was artistic. Maintaining the four brings an engineering question with it. How do you tell when a change breaks a color someone relies on?
+I made nya, danica, and laurent for friends. I made cute theme for myself. Each began with a different brief. **nya** makes almost everything pink and uses type weight to keep keywords recognizable. Danica and I co-designed **danica** to send punctuation into the background and bring names forward in lime. **laurent** puts vivid syntax in a charcoal frame with lavender anywhere blue might have slipped in. **cute theme**, my first, pairs candy-colored code with a gray desktop and a butter-yellow tab. Once I had four themes to maintain, I needed a way to tell when a change broke a color someone relied on.
 
 [Compare nya and danica on the same file](https://danielbuva.github.io/vscode-themes/?theme=nya&compare=danica&scene=overview)
 
@@ -30,7 +30,7 @@ Try it on the `swatch` parameter in the fixture. Compare its declaration with it
 | The same fixture workspace, including a deliberate TypeScript error and Git changes | An isolated desktop VS Code profile | Can you distinguish code, a diagnostic, an added line and a removed line in context? |
 | Theme files and selected captures | README palette generation and the static gallery | Is a named swatch really used by this theme, and what did VS Code render? |
 
-A reader can switch between real captures in the gallery. This keeps TextMate grammars, language servers and VS Code’s rendering out of the browser bundle. A new workbench color goes in the extension file. A changed screenshot comes from the editor. A stale palette table fails the documentation check. [Contributor guide](../CONTRIBUTING.md)
+I used real VS Code captures in the gallery to keep TextMate grammars, language servers and VS Code’s rendering out of the browser bundle. A new workbench color goes in the extension file. A changed screenshot comes from the editor. A stale palette table fails the documentation check. [Contributor guide](../CONTRIBUTING.md)
 
 The pull request checks cover manifest identity and packaged contents as well as theme syntax. The visual guide specifies which scenes can be compared automatically and which need a person to inspect them. An editor upgrade, a different OS font rasterizer or a new language extension can change a screenshot. Keep that environment with the baseline. [Visual checks and baseline updates](VISUAL.md) · [Release and recovery](RELEASING.md)
 
@@ -42,13 +42,13 @@ On **December 1, 2026**, the public Marketplace listings reported **2,738 cumula
 
 ## Credits
 
-Dani created the original extensions and their four icons, and published the themes on the Marketplace. Danica co-designed the theme that carries her name, and Dani made laurent for Laurent. The token rules also have roots in Night Owl and Bearded Theme. A Claude-assisted design pass produced the refinements and before/after evidence shown above. The later Codex-assisted work added the shared verification, packaging, gallery and documentation around those designs. [Design-pass record](REFINEMENT.md) · [Provenance and licenses](PROVENANCE.md)
+I created the original extensions and their four icons, and published the themes on the Marketplace. Danica co-designed the theme that carries her name. I made laurent for Laurent. The token rules also have roots in Night Owl and Bearded Theme. I used Claude to help refine the designs and produce the before-and-after comparisons shown above. I used Codex to help add shared verification, packaging, the gallery, and documentation. [Design-pass record](REFINEMENT.md) · [Provenance and licenses](PROVENANCE.md)
 
 ## Portfolio copy
 
 **Short description**
 
-Four independently published VS Code themes Dani made for friends and for their own editor. Danica co-designed the grape-and-lime theme that bears her name. Explore the same code and workbench in all four, then follow a real contrast bug from a Python screenshot to the TextMate rule that caused it.
+I made and published four VS Code themes for friends and for my own editor. Danica and I co-designed the grape-and-lime theme that bears her name. Explore the same code and workbench in all four, then follow a real contrast bug from a Python screenshot to the TextMate rule that caused it.
 
 **Suggested résumé entry**
 
