@@ -101,7 +101,7 @@ function build() {
   }
   fs.rmSync(output, { recursive: true, force: true }); // Dedicated build output.
   fs.mkdirSync(output, { recursive: true });
-  for (const file of ["index.html", "app.js", "style.css", "fonts", "icons", "art"]) {
+  for (const file of ["index.html", "app.js", "style.css", "fonts", "icons"]) {
     fs.cpSync(path.join(root, "site", file), path.join(output, file), { recursive: true });
   }
   for (const slug of Object.keys(themes)) {
