@@ -1,4 +1,4 @@
-# Four little outfits for one editor
+# vs code themes made for me and my friends!
 
 Dani published four themes under the same Marketplace account. Each began with a different brief. **nya** makes almost everything pink and uses type weight to keep keywords recognizable. **danica**, co-designed with Danica, sends punctuation into the background and brings names forward in lime. **laurent** puts vivid syntax in a charcoal frame with lavender anywhere blue might have slipped in. **cute theme**, Dani’s first, pairs candy-colored code with a gray desktop and a butter-yellow tab. The original question was artistic. Maintaining the four brings an engineering question with it. How do you tell when a change breaks a color someone relies on?
 
