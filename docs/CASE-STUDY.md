@@ -38,7 +38,7 @@ The pull request checks cover manifest identity and packaged contents as well as
 
 People already have these extensions installed. Keeping the original publisher IDs, picker labels and compatible engine ranges lets each fix reach the right audience through a normal extension update. The repository’s historical tags and package manifests disagree on two versions. The release process starts with the version actually published for that ID, then packages each candidate separately. All four VSIXs installed into isolated macOS profiles and rendered TypeScript with the expected workbench colors at their original engine floors. Cute theme ran on VS Code 1.69.0, and the three dark themes ran on 1.76.0. [Baseline audit](AUDIT.md) · [Version history and install counts](IMPACT.md)
 
-On **December 1, 2026**, the public Marketplace listings reported **2,738 cumulative installs** across the four extensions, including **2,211 for cute theme**. That count describes installs across listings. The Marketplace supplies no corresponding count of distinct or active people here. [Dated measurements and sources](IMPACT.md)
+On **December 1, 2026**, the public Marketplace listings reported **2,738 cumulative installs** across the four extensions, including **2,211 for cute theme**. The Marketplace doesn't report how many distinct or active users those installs represent. [Dated measurements and sources](IMPACT.md)
 
 ## Credits
 
